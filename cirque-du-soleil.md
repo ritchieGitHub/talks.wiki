@@ -1,7 +1,7 @@
 Lukas geht nicht mit.
 
 Grundsätzlich seeehr langfristig ....
-Lg Julia ;)
+Lg Julia  :wink:
 
 Ritchie wird sich jeden termin frei halten  :sunglasses:
 
@@ -14,6 +14,11 @@ Ritchie wird sich jeden termin frei halten  :sunglasses:
  26.3 Sonntag 18:00 - Ritchie
 
  31.3 Freitag 19:30 - Ritchie, !Julia trainiert immer freitags...
+
+ 8.4 Samstag 19:30 - Julia, Ritchie
+
+ 15.4 Samstag 19:30 - Julia, Ritchie
+
 
 
 
