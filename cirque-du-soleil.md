@@ -1,6 +1,6 @@
 Lukas geht nicht mit.
 
-Grundsätzlich seeehr langfristig ....
+Grundsätzlich seeehr langfristig .... am besten Samstags 
 Lg Julia  :wink:
 
 Ritchie wird sich jeden termin frei halten  :sunglasses:
