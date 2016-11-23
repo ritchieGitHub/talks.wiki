@@ -3,7 +3,7 @@ Lukas geht nicht mit.
 Grundsätzlich seeehr langfristig ....
 Lg Julia ;)
 
-Ritchie wird sich jeden termin frei halten ;)
+Ritchie wird sich jeden termin frei halten  :sunglasses:
 
  12.3 Sonntag 18:00 
 
