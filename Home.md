@@ -1,2 +1,1 @@
-verschiedenste themen
-Allerlei-Themen
+verschiedenste themen [[Allerlei-Themen]]
