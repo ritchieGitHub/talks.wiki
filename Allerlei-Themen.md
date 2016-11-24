@@ -5,6 +5,7 @@ Aktuelle themen
 
 * Buch-  das seelenleben der tiere
  * https://www.youtube.com/watch?v=ggM1hWrW_Lw
+ * episodisches Gedächtnis http://science.orf.at/stories/2810691/
 
 * befruchtung ohne mann - schon längst möglich, aber interessanter Ansatz
  * http://www.tagesspiegel.de/wissen/erfolg-bei-zeugung-mit-spermien-aus-der-retorte-werden-maenner-entbehrlich/13018186.html
