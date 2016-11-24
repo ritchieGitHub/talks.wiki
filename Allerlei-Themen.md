@@ -42,3 +42,5 @@ Aktuelle themen
  * Was war mein größter fehler? Was habe ich daraus gelernt?
 
 * Suche nach Karrierevorbildern
+ * Ritchie kennt ein junger österreichische forscher (chemie oder phisik weiß nicht mehr sicher der nach einige zwiechen stops -> plank inst. und amerika jetzt ein profesur in dresden hat und daneben forscht) , der ist ab und zu in wien ist und kann versuchen ein treffen zu organiesieren.
+ * Ritchie kennt ein paar mitarbeiter von NASA/ESA, wenn du kontakt haben willst? 
