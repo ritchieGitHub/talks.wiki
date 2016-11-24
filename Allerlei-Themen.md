@@ -19,6 +19,7 @@ Aktuelle themen
 * Diskussion sind Tierversuche unentbehrlich?
  * https://www.amazon.de/gp/product/022637565X/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
  * http://mobil.bfr.bund.de/de/zebet-1433.html
+ * http://www.faz.net/aktuell/feuilleton/forschung-und-lehre/warum-tierversuche-unverzichtbar-sind-13220336.html
  * Julia sucht Artikel/Bücher/Publikationen die die "für" positionen darstellen
 
 * Quanten verschränkung
