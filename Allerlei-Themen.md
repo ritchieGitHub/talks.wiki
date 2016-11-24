@@ -21,7 +21,7 @@ Aktuelle themen
  * http://mobil.bfr.bund.de/de/zebet-1433.html
  * http://www.faz.net/aktuell/feuilleton/forschung-und-lehre/warum-tierversuche-unverzichtbar-sind-13220336.html
  * Julia sucht Artikel/Bücher/Publikationen die die "für" positionen darstellen
-
+ * schau dir "pubmed" an! Dort gibt es freie papers, fast alle publikationen sind frei zugänglich.
 * Quanten verschränkung
  * warum wird die beschränkung der lichtgeschwingigkeit für information nicht gebrochen
 
