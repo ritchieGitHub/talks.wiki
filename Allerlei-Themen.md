@@ -45,4 +45,7 @@ Aktuelle themen
 
 * Suche nach Karrierevorbildern
  * Ritchie kennt ein junger österreichische forscher (chemie oder phisik weiß nicht mehr sicher) der nach einige zwischen stops -> plank inst. und amerika jetzt ein profesur in dresden hat und haubtsächlich forscht) , der ist ab und zu in wien ist und kann versuchen ein treffen zu organiesieren. - toll!!:)
+Wenn ich den namen weiß, kann ich mal im internet nachlesen! :)
+Fragen wir lieber erst nach wegen einem treffen, wenn ich bescheid weiß ;)
  * Ritchie kennt ein paar mitarbeiter von NASA/ESA, wenn du kontakt haben willst? - gerne! Besprechen wir dann :)
+Thomas A MCglynn 
