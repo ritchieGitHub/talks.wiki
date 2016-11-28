@@ -3,6 +3,7 @@ Aktuelle themen
 * ABC-Theorie
  * Julia sucht artikel - in einem der populärwissenschaftlichen magazine!
 
+* [[Seelenleben-der-tiere]]
 * Buch-  das seelenleben der tiere
  * https://www.youtube.com/watch?v=ggM1hWrW_Lw
  * episodisches Gedächtnis http://science.orf.at/stories/2810691/
