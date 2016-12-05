@@ -23,6 +23,12 @@ Aktuelle themen
  * http://www.faz.net/aktuell/feuilleton/forschung-und-lehre/warum-tierversuche-unverzichtbar-sind-13220336.html
  * Julia sucht Artikel/Bücher/Publikationen die die "für" positionen darstellen
  * schau dir "pubmed" an! Dort gibt es freie papers, fast alle publikationen sind frei zugänglich.
+ * denk anstoß
+noch ein denkanstoß (in diesen kontext) den ich mir gerade von ein film erinnere. 
+Kern dieser film war der frage ob man erkenntnisse die in ein Nazi-KZ durch medizinische tests an insasssen verwenden verwenden darf oder ob man diese "vergessen" soll.
+Dies als antword auf, sind medizinische erkenntnisse die durch moralisch zweifelhafte tests an tiere zeichen eine bessere Welt? Oder müssen wir das opfer bingen (menschen sterben durch krankheiten), und dürfen diese erkenntnisse erst bekommen wenn wir ein weg finden Sie ohne leit zu bekommen?
+Wobei naturlich hier "moralisch" nicht objektiv fasbar ist ;-)
+
 * Quanten verschränkung
  * warum wird die beschränkung der lichtgeschwingigkeit für information nicht gebrochen
 
