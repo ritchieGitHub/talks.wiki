@@ -1,5 +1,7 @@
 Wale haben Kultur (Kenzeqenzen für die erhaltuns masnahmen)
 
+zusammen fassung von https://www.vetmeduni.ac.at/de/infoservice/veranstaltungen/detail/termin/2016/12/15/mensch_tier-2/
+
 Die aktuelle arten schutz konventionen, schützen nur arten wenn Sie global gesehen von aussterben bedrohr sind, was ein völlicger humbug ist... Ala man darf fangen bis eine art auf der rote liste wandert und dann wartet man bis sie wieder runter kommt.Das passiert nahezu nie weil meistens die populationen komplex sind und dadurch sie sich nicht erhohlen können. Die wale sind ein gutes beispiel dafür.
 
 Es gib weltweit zwar sehr viele grosse tumpler (delfine), diese leben aber in kleine gruppen von so 100 bis 300 tiere die kaum kontakte zu andere gruppen haben, diese gruppen bleiben in der regel auch in bestimmte geographische gebiete. Sehr schön zu beobachten ist das in diese Gruppen jeweils eigenständige kulturen entstehen. z.b. wie die kinder krippen organisiert werden wie gemeinschaftlich gejagt wird oder wie die teenager sub gruppen bilden. Was wiischschaftlich noch nicht geklärt ist wie diese gruppen inzucht verhiondern können. Das wird wahrscheinlich über einen austasch mit andere Gruppen passiern, aber das wie ist noch unbekannt. Wichtig ist auf jeden fall das die wissensweitergabe in solche gruppen sowohl horizontal alsoauch vertikal passiert. 
