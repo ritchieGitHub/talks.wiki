@@ -56,3 +56,6 @@ Wenn ich den namen weiß, kann ich mal im internet nachlesen! :)
 Fragen wir lieber erst nach wegen einem treffen, wenn ich bescheid weiß ;)
  * Ritchie kennt ein paar mitarbeiter von NASA/ESA, wenn du kontakt haben willst? - gerne! Besprechen wir dann :)
 Thomas A MCglynn 
+
+* [[Wale haben Kultur]] (Kenzeqenzen für die erhaltuns masnahmen)
+
