@@ -8,9 +8,9 @@ Aktuelle themen
  * https://www.youtube.com/watch?v=ggM1hWrW_Lw
  * episodisches Gedächtnis http://science.orf.at/stories/2810691/
 
-* befruchtung ohne mann - schon längst möglich, aber interessanter Ansatz
+* befruchtung ohne mann
  * http://www.tagesspiegel.de/wissen/erfolg-bei-zeugung-mit-spermien-aus-der-retorte-werden-maenner-entbehrlich/13018186.html
- * Ritchie fragt: wie schon längst möglich? Welche alternativen?
+ * Mit 2 frauen und ein mann ist es früher schon gegangen.
 
 * Das geheime leben der bäume 
  * Denkansatz- "vermenschlichung" von pflanzen für mich nicht gerechtfertigt!
@@ -45,17 +45,20 @@ Wobei naturlich hier "moralisch" nicht objektiv fasbar ist ;-)
 * Hirn computer steuerung
  * https://www.scientificamerican.com/article/wireless-brain-implant-allows-ldquo-locked-in-rdquo-woman-to-communicate/?WT.mc_id=SA_HLTH_20161122
 
+* Herz hirn  (Herz Herzkohärenz)
+ * http://mymonk.de/was-dein-herz-dir-sagen-will/
+
 * Perzeption, Selbstbild - Vorbereitung auf Vorstellungsgespräche?
  * Welche Eigenschaften beschreiben mich?
  * Welche Stärken+Beispiele
  * Was war mein größter fehler? Was habe ich daraus gelernt?
 
 * Suche nach Karrierevorbildern
- * Ritchie kennt ein junger österreichische forscher (chemie oder phisik weiß nicht mehr sicher) der nach einige zwischen stops -> plank inst. und amerika jetzt ein profesur in dresden hat und haubtsächlich forscht) , der ist ab und zu in wien ist und kann versuchen ein treffen zu organiesieren. - toll!!:)
-Wenn ich den namen weiß, kann ich mal im internet nachlesen! :)
-Fragen wir lieber erst nach wegen einem treffen, wenn ich bescheid weiß ;)
- * Ritchie kennt ein paar mitarbeiter von NASA/ESA, wenn du kontakt haben willst? - gerne! Besprechen wir dann :)
-Thomas A MCglynn 
+ * Treffen mit Prof martin -> erledigt mit großen erfolg ;-)
+ * Ritchie kennt ein paar mitarbeiter von NASA/ESA -> email kommunikation gestartet
 
 * [[Wale haben Kultur]] (Kenzeqenzen für die erhaltuns masnahmen)
 
+* Scobel: evolutionäre genetic (sendung von 15.03.05)
+ * Beginning of life (Wie konnten die erste Monukule mit der reproduktion beginnen)
+ * Wie speilt die quantenphysik in diesen kontext mit
