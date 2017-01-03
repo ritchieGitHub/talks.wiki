@@ -68,5 +68,6 @@ Wobei naturlich hier "moralisch" nicht objektiv fasbar ist ;-)
  * https://bme.htu.at/
  * inhalt: http://www.tuwien.ac.at/lehre/masterstudien/biomedical_engineering/
  * faq: http://www.tuwien.ac.at/fileadmin/t/fak-biomed/FAQs-BME/bme-faq_2014.pdf
- * Ritchie und Julie erfüllen beide die voraussetzungen
+ * Ritchie und Julia erfüllen beide die voraussetzungen
    * Ritchie brauch wahrscheinlich ein paar ECTS punkte als aktualisieung
+ * ab 5.1.2017 anmeldung möglich
