@@ -60,5 +60,6 @@ Wobei naturlich hier "moralisch" nicht objektiv fasbar ist ;-)
 * [[Wale haben Kultur]] (Kenzeqenzen für die erhaltuns masnahmen)
 
 * Scobel: evolutionäre genetic (sendung von 15.03.05)
+ * http://www.3sat.de/page/?source=/scobel/180717/index.html
  * Beginning of life (Wie konnten die erste Monukule mit der reproduktion beginnen)
  * Wie speilt die quantenphysik in diesen kontext mit
