@@ -38,7 +38,7 @@ Wobei naturlich hier "moralisch" nicht objektiv fasbar ist ;-)
 * Auswahl Oper für Anfang nächstes jahr
 
 * Reise jahr unterstützung
- * Ritchie hat eine idee ;)
+ * Ritchie hat eine idee, und wir sind drann!
 
 * [[Alkoholismus-schuld-der-gesellschaft]]
 
