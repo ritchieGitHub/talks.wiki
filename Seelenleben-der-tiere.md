@@ -2,6 +2,7 @@
 
  * kähen schlittenfahrt https://www.youtube.com/watch?v=ggM1hWrW_Lw
  * episodisches Gedächtnis http://science.orf.at/stories/2810691/
+ * hun inteligenter als gedacht http://science.orf.at/stories/2818070
 
 * Persönlichkeiten bei fische sa-12.2017 Seite 17
 
